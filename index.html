@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Mother's Day 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:
+    radial-gradient(circle at top left,#ffd6e7 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#ffe8c7 0%,transparent 30%),
+    linear-gradient(135deg,#fff0f5,#ffe4ec,#ffe8d9);
+    min-height:100vh;
+    color:#6b3e52;
+    position:relative;
+}
+
+/* Background Glow */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:rgba(255,192,203,0.25);
+    border-radius:50%;
+    filter:blur(120px);
+    top:-100px;
+    left:-100px;
+    animation:moveGlow 8s ease-in-out infinite alternate;
+    z-index:-2;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:rgba(255,228,181,0.3);
+    border-radius:50%;
+    filter:blur(120px);
+    bottom:-100px;
+    right:-100px;
+    animation:moveGlow2 10s ease-in-out infinite alternate;
+    z-index:-2;
+}
+
+@keyframes moveGlow{
+    to{
+        transform:translate(80px,40px);
+    }
+}
+
+@keyframes moveGlow2{
+    to{
+        transform:translate(-60px,-30px);
+    }
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:fixed;
+    bottom:-30px;
+    animation:floatUp linear forwards;
+    z-index:0;
+    opacity:0.8;
+}
+
+@keyframes floatUp{
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Main */
+
+.container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* Title */
+
+.title{
+    font-family:'Dancing Script',cursive;
+    font-size:5rem;
+    color:#ff4f81;
+    text-shadow:0 4px 15px rgba(255,79,129,0.25);
+    animation:fadeDown 1.5s ease;
+}
+
+.subtitle{
+    margin-top:10px;
+    font-size:1.2rem;
+    color:#8b5e74;
+}
+
+/* Input */
+
+.name-box{
+    margin:35px auto;
+}
+
+input{
+    width:320px;
+    max-width:90%;
+    padding:16px 22px;
+    border:none;
+    border-radius:40px;
+    outline:none;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 25px rgba(255,105,135,0.15);
+    font-size:1rem;
+    text-align:center;
+    color:#6b3e52;
+}
+
+/* Card */
+
+.card{
+    margin:40px auto;
+    max-width:760px;
+    background:rgba(255,255,255,0.35);
+    backdrop-filter:blur(15px);
+    border-radius:35px;
+    padding:45px 35px;
+    box-shadow:0 15px 40px rgba(255,105,135,0.15);
+    animation:floatCard 5s ease-in-out infinite;
+}
+
+@keyframes floatCard{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+.flower{
+    font-size:110px;
+    animation:bloom 2s infinite alternate;
+}
+
+@keyframes bloom{
+    to{
+        transform:scale(1.08) rotate(5deg);
+    }
+}
+
+.message{
+    margin-top:20px;
+    font-size:1.3rem;
+    line-height:2;
+    color:#7a4c62;
+}
+
+.highlight{
+    color:#ff4f81;
+    font-weight:600;
+}
+
+/* Gallery */
+
+.gallery-title{
+    margin-top:70px;
+    font-size:2.5rem;
+    color:#ff4f81;
+    font-family:'Dancing Script',cursive;
+}
+
+.gallery{
+    margin:35px auto 60px;
+    max-width:1100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    padding:0 20px;
+}
+
+.photo{
+    height:260px;
+    border-radius:30px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 12px 30px rgba(255,105,135,0.18);
+    transition:0.4s;
+}
+
+.photo:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Awards */
+
+.awards{
+    max-width:1000px;
+    margin:70px auto;
+}
+
+.awards h2{
+    font-size:2.8rem;
+    color:#ff4f81;
+    margin-bottom:35px;
+    font-family:'Dancing Script',cursive;
+}
+
+.award-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.award-card{
+    background:rgba(255,255,255,0.45);
+    padding:30px;
+    border-radius:30px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 25px rgba(255,105,135,0.15);
+    transition:0.4s;
+}
+
+.award-card:hover{
+    transform:translateY(-8px) scale(1.03);
+}
+
+.award-card h3{
+    margin-top:15px;
+    color:#ff4f81;
+}
+
+/* Typewriter */
+
+.typewriter{
+    max-width:850px;
+    margin:80px auto;
+    padding:40px;
+    background:rgba(255,255,255,0.35);
+    border-radius:30px;
+    backdrop-filter:blur(12px);
+    font-size:1.3rem;
+    line-height:2;
+    color:#7a4c62;
+    min-height:180px;
+    box-shadow:0 10px 30px rgba(255,105,135,0.15);
+}
+
+/* Gift Box */
+
+.gift-section{
+    margin:80px auto;
+}
+
+.gift-box{
+    font-size:120px;
+    cursor:pointer;
+    transition:0.4s;
+    animation:bounce 2s infinite;
+}
+
+.gift-box:hover{
+    transform:scale(1.1);
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+.surprise{
+    display:none;
+    margin-top:30px;
+    animation:fadeIn 1s ease;
+}
+
+.surprise h2{
+    font-family:'Dancing Script',cursive;
+    font-size:3rem;
+    color:#ff4f81;
+}
+
+.surprise p{
+    margin-top:15px;
+    font-size:1.3rem;
+    color:#7a4c62;
+}
+
+/* Footer */
+
+footer{
+    padding:40px;
+    color:#8b5e74;
+}
+
+/* Animations */
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .title{
+        font-size:3.5rem;
+    }
+
+    .message{
+        font-size:1.1rem;
+    }
+
+    .flower{
+        font-size:85px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="title">Happy Mother's Day 💖</h1>
+
+    <p class="subtitle">
+        To the woman who fills life with love, warmth, and happiness 🌸
+    </p>
+
+    <div class="name-box">
+        Mrs. BABITA KANYAL 💕
+    </div>
+
+    <div class="card">
+
+        <div class="flower">🌷</div>
+
+        <div class="message">
+
+            Dear <span class="highlight" id="MammaName">Mamma</span>, <br><br>
+
+            Thank you for every sacrifice, every hug,
+            every smile, and every moment of love. 💖<br>
+
+            You are the strongest and kindest person I know,
+            and today is all about celebrating YOU ✨
+
+        </div>
+
+    </div>
+
+    <!-- PHOTO GALLERY -->
+
+    <h2 class="gallery-title">Beautiful Memories 📸</h2>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="pic5.jpeg">
+        </div>
+
+        <div class="photo">
+            <img src="p2.jpeg">
+        </div>
+
+        <div class="photo">
+            <img src="pic4.jpeg">
+        </div>
+
+        <div class="photo">
+            <img src="pic1.jpeg">
+        </div>
+
+    </div>
+
+    <!-- AWARDS -->
+
+    <div class="awards">
+
+        <h2>Mamma Awards 🏆</h2>
+
+        <div class="award-grid">
+
+            <div class="award-card">
+                <div style="font-size:60px;">👩‍🍳</div>
+                <h3>Best Chef Award</h3>
+                <p>For making every meal magical ✨</p>
+            </div>
+
+            <div class="award-card">
+                <div style="font-size:60px;">🤗</div>
+                <h3>Warmest Hug Award</h3>
+                <p>Your hugs fix everything 💖</p>
+            </div>
+
+            <div class="award-card">
+                <div style="font-size:60px;">🌟</div>
+                <h3>Super Mamma Award</h3>
+                <p>For being strong every single day 🌸</p>
+            </div>
+
+            <div class="award-card">
+                <div style="font-size:60px;">❤️</div>
+                <h3>Lifetime Love Award</h3>
+                <p>For loving endlessly and unconditionally 💕</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TYPEWRITER MESSAGE -->
+
+    <div class="typewriter">
+        <span id="typing"></span>
+    </div>
+
+    <!-- GIFT BOX -->
+
+    <div class="gift-section">
+
+        <div class="gift-box" onclick="openGift()">
+            🎁
+        </div>
+
+        <div class="surprise" id="surprise">
+
+            <h2>Surprise for Mamma 💖</h2>
+
+            <p>
+                Thank you for being my biggest supporter,
+                my safe place, and my forever inspiration 🌸
+            </p>
+
+            <div style="font-size:80px; margin-top:20px;">
+                💐💕✨
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Made with endless love ❤️
+    </footer>
+
+</div>
+
+<script>
+
+/* Custom Name */
+
+function changeName(name){
+
+    document.getElementById("MammaName").innerText =
+    name || "Mamma";
+
+}
+
+/* Floating Hearts */
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    const emojis = ["💖","💕","🌸","💗","✨"];
+
+    heart.innerHTML =
+    emojis[Math.floor(Math.random()*emojis.length)];
+
+    heart.style.left =
+    Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+    (Math.random() * 20 + 15) + "px";
+
+    heart.style.animationDuration =
+    (Math.random() * 4 + 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,350);
+
+/* TYPEWRITER EFFECT */
+
+const text =
+"Mamma, I may not say this enough, but thank you for everything you do for me every single day. Thank you for staying awake when I was sick, for supporting me even when things were difficult, and for always putting my happiness before your own. Your love has been my biggest strength, your hugs have been my safest place, and your smile has always made bad days feel better. I honestly don't know what I would do without you. No matter how much I grow up, I will always need your guidance, your care, and your love. Thank you for being the heart of our family and the most wonderful mother in the world 💖";
+
+let i = 0;
+
+function typeWriter(){
+
+    if(i < text.length){
+
+        document.getElementById("typing").innerHTML +=
+        text.charAt(i);
+
+        i++;
+
+        setTimeout(typeWriter,40);
+    }
+
+}
+
+typeWriter();
+
+/* Gift Box */
+
+function openGift(){
+
+    document.getElementById("surprise").style.display =
+    "block";
+
+}
+
+</script>
+
+</body>
+</html>
